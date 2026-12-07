@@ -98,7 +98,7 @@ Working Papers
     </div>
   </details>
 </div>
-
+<br>
 
 [**Watching Each Other: Partisan Poll-Watchers and the Vote Count**](https://francisco-pardo-pajuelo.github.io/files/elections_PARDO.pdf)
 <div style="margin-top: -1.2em;">
